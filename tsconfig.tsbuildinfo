@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/components/GlbModel.tsx","./src/components/Loader.tsx","./src/components/ModelCard.tsx","./src/components/Viewer.tsx","./src/data/models.ts","./src/pages/Home.tsx","./src/pages/ModelView.tsx"],"version":"5.9.3"}
