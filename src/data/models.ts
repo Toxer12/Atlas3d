@@ -13,12 +13,22 @@ export const models: Model3D[] = [
   {
     id: "kosc",
     name: "Kość miednicza",
-    glbUrl: "/models/Kosc.glb",
-    description: "Skonwertowany z oryginalnego pliku .fbx.",
+    glbUrl: "/models/miednicza3.glb",
+    description: "Test opisu",
   },
   {
     id: "lawka",
     name: "Ławka",
-    glbUrl: "/models/Lawka.glb",
+    glbUrl: "/models/Ławka.glb",
+  },
+  {
+    id: "kosc2",
+    name: "Kość krzyżowa",
+    glbUrl: "/models/KośćKrzyżowa1.glb",
+  },
+  {
+    id: "kosc3",
+    name: "Kręg lędzwiowy",
+    glbUrl: "/models/Kreg.glb",
   },
 ];
